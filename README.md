@@ -150,4 +150,4 @@ See `requirements.txt`. Key libraries:
 ## 🌐 Live Demo
 
 > Hosted on Streamlit Community Cloud:  
-> **[https://deepfake-audio-detection-umut6yhavrlzzncrmwmzaf.streamlit.app/](#)** ← update after deployment
+> **[https://deepfake-audio-detection-umut6yhavrlzzncrmwmzaf.streamlit.app](#)**
